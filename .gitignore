@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+build/
+.local/
+agent-token.txt
+.env
